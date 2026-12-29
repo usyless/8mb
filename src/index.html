@@ -3,19 +3,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>8mb - free local video compressor</title>
-    <meta content="Browser based video compression, conveniently to 8mb (actually 20MiB but its adjustable!)" name="description">
-    <meta property="og:title" content="8mb - free local video compressor">
-    <meta property="og:description" content="Browser based video compression, conveniently to 8mb (actually 20MiB but its adjustable!)">
+    <title>8mb - Free Local Browser Video Compressor (Discord &amp; Web)</title>
+    <meta name="description" content="Compress videos to 8MB, 10MB, 25MB, or any custom size directly in your browser using Mediabunny and FFmpeg.wasm. Fast, free, and 100% local - no uploads.">
+    <meta name="theme-color" content="#000000">
+    <link rel="canonical" href="https://usyless.uk/8mb/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="8mb">
     <meta property="og:url" content="https://usyless.uk/8mb/">
-    <link rel="canonical" href="https://usyless.uk/8mb/"/>
-    <meta property="og:image" content="https://usyless.uk/assets/8mb.ico">
+    <meta property="og:title" content="8mb - Free Local Browser Video Compressor (Discord &amp; Web)">
+    <meta property="og:description" content="Compress videos to 8MB, 10MB, 25MB, or any custom size directly in your browser using Mediabunny and FFmpeg.wasm. Fast, free, and 100% local - no uploads.">
+    <meta property="og:image" content="https://usyless.uk/8mb/assets/icon512.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
+    <meta property="og:image:alt" content="8mb logo">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="8mb - Free Local Browser Video Compressor (Discord &amp; Web)">
+    <meta name="twitter:description" content="Compress videos to 8MB, 10MB, 25MB, or any custom size directly in your browser using Mediabunny and FFmpeg.wasm. Fast, free, and 100% local - no uploads.">
+    <meta name="twitter:image" content="https://usyless.uk/8mb/assets/icon512.png">
+    <meta name="twitter:image:alt" content="8mb logo">
+
     <link rel="icon" type="image/svg+xml" href="./favicon.svg">
     <link rel="shortcut icon" type="image/x-icon" href="./favicon.ico">
-    <meta name="keywords" content="usy, 8mb, discord video, video compression, compression, ffmpeg">
-    <link rel="manifest" href="./8mb.webmanifest"/>
+    <link rel="apple-touch-icon" href="./assets/icon192.png">
+    <link rel="manifest" href="./8mb.webmanifest">
     <link rel="stylesheet" href="./styles.css">
     <link rel="stylesheet" href="./popup.css">
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": "8mb",
+            "url": "https://usyless.uk/8mb/",
+            "description": "Compress videos to 8MB, 10MB, 25MB, or any custom size directly in your browser using Mediabunny and FFmpeg.wasm. Fast, free, and 100% local with no uploads.",
+            "applicationCategory": "MultimediaApplication",
+            "operatingSystem": "Any",
+            "browserRequirements": "Requires JavaScript and WebAssembly",
+            "isAccessibleForFree": true,
+            "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+            },
+            "image": "https://usyless.uk/8mb/assets/icon512.png",
+            "featureList": [
+                "Target file size video compression (8MiB, 10MiB, 20MiB, 25MiB, 50MiB, or custom)",
+                "Hardware-accelerated Mediabunny encoding with FFmpeg.wasm fallback",
+                "Batch queue processing with drag-and-drop and clipboard paste",
+                "Custom audio bitrate and FFmpeg encoder presets",
+                "100% client-side local processing with no server uploads"
+            ]
+        }
+    </script>
 </head>
 <body>
 <div id="wrapper">
@@ -95,7 +136,7 @@
     </div>
 </div>
 <div id="bottomContent">
-    <a href="https://github.com/usyless/8mb" target="_blank">source code</a>
+    <a href="https://github.com/usyless/8mb" target="_blank" rel="noopener">source code</a>
 </div>
 
 <template id="settingsTemplate">

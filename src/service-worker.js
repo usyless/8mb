@@ -1,5 +1,5 @@
 const cacheSuffix = '-8mb';
-const cacheName = `v51${cacheSuffix}`;
+const cacheName = `v52${cacheSuffix}`;
 
 const contentToCache = [
     './favicon.ico',
